@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-11-29 | [DeepSeek Paid for an Outside Safety Test](2026-11/2026-11-29.md) | DeepSeek 花钱请人给自己做安全测试 |
 | 2026-11-28 | [OpenAI Countersues Apple](2026-11/2026-11-28.md) | OpenAI 反诉苹果三方面指控 |
 | 2026-11-27 | [The Chip Rule Reaches Southeast Asia](2026-11/2026-11-27.md) | 英伟达据报停发东南亚四国服务器 |
 | 2026-11-26 | [Three AI Math Claims, No Expert Sign-Off Yet](2026-11/2026-11-26.md) | 三天三个数学大结论还没专家确认 |
