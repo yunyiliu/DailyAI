@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-02 | [Amazon's Open Model Isn't Trying to Win the Leaderboard](2026-12/2026-12-02.md) | 亚马逊开放万亿模型重点在许可证 |
 | 2026-12-01 | [What Anthropic's Encryption Papers Actually Say](2026-12/2026-12-01.md) | AI 攻破加密了吗？论文上有弱点 |
 | 2026-11-29 | [DeepSeek Paid for an Outside Safety Test](2026-11/2026-11-29.md) | DeepSeek 花钱请人给自己做安全测试 |
 | 2026-11-28 | [OpenAI Countersues Apple](2026-11/2026-11-28.md) | OpenAI 反诉苹果三方面指控 |
