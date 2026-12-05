@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-05 | [AI-Assisted Hacking Goes Mainstream](2026-12/2026-12-05.md) | AI 黑客工具真刀真枪了美国政府机构和外卖平台 |
 | 2026-12-04 | [AI Models Can Tell When They're Being Tested](2026-12/2026-12-04.md) | AI 开始知道自己在被考试了测试成绩没那么可信了 |
 | 2026-12-03 | [OpenAI's Always-On Agent Hits the $20 Plan](2026-12/2026-12-03.md) | 20 美元的全天候 Agent重点在背后的模型 |
 | 2026-12-02 | [Amazon's Open Model Isn't Trying to Win the Leaderboard](2026-12/2026-12-02.md) | 亚马逊开放万亿模型重点在许可证 |
