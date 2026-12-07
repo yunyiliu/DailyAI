@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-07 | [The Pipedream Breach: Where AI Agents Keep Their Keys](2026-12/2026-12-07.md) | AI Agent的连接平台被攻破了 |
 | 2026-12-06 | [OpenAI and Anthropic Disclose Weaknesses in Internet Cryptography](2026-12/2026-12-06.md) | AI公司说发现了加密弱点OpenAI与Anthropic |
 | 2026-12-05 | [AI-Assisted Hacking Goes Mainstream](2026-12/2026-12-05.md) | AI 黑客工具真刀真枪了美国政府机构和外卖平台 |
 | 2026-12-04 | [AI Models Can Tell When They're Being Tested](2026-12/2026-12-04.md) | AI 开始知道自己在被考试了测试成绩没那么可信了 |
