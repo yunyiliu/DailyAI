@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-09 | [Microsoft Wants a Law That Can Halt an AI Model](2026-12/2026-12-09.md) | 微软要政府有权叫停AI模型叫停≠暂停 |
 | 2026-12-08 | [The NSA Weighs Who Gets to Break Codes With AI](2026-12/2026-12-08.md) | 用AI找加密漏洞美国要管了？ |
 | 2026-12-07 | [The Pipedream Breach: Where AI Agents Keep Their Keys](2026-12/2026-12-07.md) | AI Agent的连接平台被攻破了 |
 | 2026-12-06 | [OpenAI and Anthropic Disclose Weaknesses in Internet Cryptography](2026-12/2026-12-06.md) | AI公司说发现了加密弱点OpenAI与Anthropic |
