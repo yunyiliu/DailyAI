@@ -9,6 +9,8 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-14 | [OpenAI's Riemann Claim Passed Every Machine Check. That's Not the End.](2026-12/2026-12-14.md) | OpenAI说证明了扩展黎曼猜想机器检查全过，但还没完 |
+| 2026-12-13 | [The AI Hacking Wave Is Bigger Than What's Been Disclosed](2026-12/2026-12-13.md) | AI黑客在金融公司待了54小时攻击比公开的多得多 |
 | 2026-12-12 | [OpenAI's New Model Can Work for a Day Straight](2026-12/2026-12-12.md) | OpenAI新模型能连干一天说明书更值得看 |
 | 2026-12-10 | [Google Gives AI Agents Their Own Work Email](2026-12/2026-12-10.md) | 谷歌给AI发了公司邮箱还配了云电脑 |
 | 2026-12-09 | [Microsoft Wants a Law That Can Halt an AI Model](2026-12/2026-12-09.md) | 微软要政府有权叫停AI模型叫停≠暂停 |
