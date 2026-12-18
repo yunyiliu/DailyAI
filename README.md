@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-18 | [Washington Wants AI Chips That Shut Down in China](2026-12/2026-12-18.md) | 美国要让AI芯片到中国就停机 |
 | 2026-12-17 | [Four States Sue to Pause Frontier AI Until It's Proven Safe](2026-12/2026-12-17.md) | 美国四个州起诉九家AI公司含四家中国公司 |
 | 2026-12-16 | [OpenAI Asks for a Regulator. Trump Says Only If China Does.](2026-12/2026-12-16.md) | OpenAI主动要求被监管特朗普：要看中国 |
 | 2026-12-15 | [Google and OpenAI Both Shipped Agents That Act for You. Different Bets.](2026-12/2026-12-15.md) | 谷歌和OpenAI同一天放出Agent一个免费，一个收费 |
