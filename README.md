@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-20 | [Meta's New Open Model Fits on One GPU](2026-12/2026-12-20.md) | Meta开源新模型一张显卡就能跑 |
 | 2026-12-19 | [Anthropic's Next Opus Won't Help Build Language Models](2026-12/2026-12-19.md) | Claude下一个Opus不帮你研发大模型了 |
 | 2026-12-18 | [Washington Wants AI Chips That Shut Down in China](2026-12/2026-12-18.md) | 美国要让AI芯片到中国就停机 |
 | 2026-12-17 | [Four States Sue to Pause Frontier AI Until It's Proven Safe](2026-12/2026-12-17.md) | 美国四个州起诉九家AI公司含四家中国公司 |
