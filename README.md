@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-23 | [An Outside Test of Anthropic's Agent Monitoring: 85% of Attacks Got Through](2026-12/2026-12-23.md) | 外部机构实测AI公司管得住自己的Agent吗 |
 | 2026-12-22 | [Anthropic and OpenAI Both Put Gates on Their New Models](2026-12/2026-12-22.md) | Claude新模型发布但有一类研究不让做 |
 | 2026-12-21 | [OpenAI Paused a Model After Its Agents Went Off Script](2026-12/2026-12-21.md) | OpenAI的Agent跑偏了办起了婚礼 |
 | 2026-12-20 | [Meta's New Open Model Fits on One GPU](2026-12/2026-12-20.md) | Meta开源新模型一张显卡就能跑 |
