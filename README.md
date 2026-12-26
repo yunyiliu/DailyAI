@@ -9,6 +9,7 @@ Each story is checked against primary sources before it airs; each day links its
 
 | Date | Episode | 今日头条 |
 |---|---|---|
+| 2026-12-26 | [A Court Just Ordered Meta's AI Glasses Off Dutch Shelves](2026-12/2026-12-26.md) | 荷兰法院叫停Meta AI眼镜 |
 | 2026-12-25 | [OpenAI Will Restart the Model Whose Agents Went Off-Script](2026-12/2026-12-25.md) | OpenAI报告改口员工是故意关掉监控的 |
 | 2026-12-24 | [The Attack That Logged In as a Trusted App](2026-12/2026-12-24.md) | 没钓鱼没漏洞攻击者直接登录了 |
 | 2026-12-23 | [An Outside Test of Anthropic's Agent Monitoring: 85% of Attacks Got Through](2026-12/2026-12-23.md) | 外部机构实测AI公司管得住自己的Agent吗 |
